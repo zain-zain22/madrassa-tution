@@ -1,5 +1,5 @@
 {
-  "version": 1796612716763,
+  "version": 1796612952599,
   "classes": [
     {
       "id": "cls_1",
@@ -33,7 +33,7 @@
       "zain": {
         "classId": "cls_mxcok69n3c6",
         "status": {
-          "ch_mxcol08gakf": "unlocked"
+          "ch_mxcol08gakf": "locked"
         }
       }
     }
