@@ -1,5 +1,5 @@
 {
-  "version": 1796613250166,
+  "version": 1796613439354,
   "classes": [
     {
       "id": "cls_1",
@@ -19,12 +19,18 @@
               "id": "ch_mxcol08gakf",
               "name": "chapter 1",
               "hidden": false
+            },
+            {
+              "id": "ch_mxcp7zbvcg8",
+              "name": "Chapter 2",
+              "hidden": false
             }
           ]
         }
       ],
       "timetable": [
-        "ch_mxcol08gakf"
+        "ch_mxcol08gakf",
+        "ch_mxcp7zbvcg8"
       ]
     }
   ],
